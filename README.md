@@ -10,11 +10,14 @@ A novel hybrid neural network for active fire segmentation, fusing deep semantic
 ## Citation
 If you find this work useful in your research, please consider citing our paper:
 ```bibtex
-@article{Fusioka2026,
-  title={Exploring Contextual and Interpretable Spectral Learning for Active Fire Segmentation using Multi-Sensor Landsat-8 and Sentinel-2 Data},
-  author={Fusioka, André M and Pereira, Gabriel H de Almeida and Nassu, Bogdan T and Menotti, David and Minetto, Rodrigo},
-  year={2026}
-}
+@ARTICLE{Fusioka2026,
+  author={Fusioka, André Minoro and Pereira, Gabriel Henrique de Almeida and Nassu, Bogdan Tomoyuki and Menotti, David and Minetto, Rodrigo},
+  journal={IEEE Transactions on Geoscience and Remote Sensing}, 
+  title={Exploring Contextual and Interpretable Spectral Learning for Active Fire Segmentation Using Multisensor Landsat-8 and Sentinel-2 Data}, 
+  year={2026},
+  volume={64},
+  pages={4709116-4709116},
+  doi={10.1109/TGRS.2026.3754182}}
 ```
 
 ## Abstract
